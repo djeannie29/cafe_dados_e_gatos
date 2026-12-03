@@ -87,5 +87,3 @@ La [documentación de la caché de uv](https://docs.astral.sh/uv/concepts/cache/
 ### El modelo responde despacio
 
 Empieza por 2B. Si el equipo tiene margen, compáralo con [Qwen 3.5 4B](https://ollama.com/library/qwen3.5:4b) usando la misma pregunta en chats nuevos. Con el modelo cargado, `ollama ps` indica el uso de CPU y GPU en **PROCESSOR**. Revisa la [compatibilidad de GPU de Ollama](https://docs.ollama.com/gpu) antes de contar con aceleración.
-
-**Confirmado en el registro:** se ejecutó el instalador y se compiló la extensión Rust. El registro no confirma que `uv sync` terminara ni que el chat local de OpenJarvis funcionara.
