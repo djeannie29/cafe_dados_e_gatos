@@ -87,5 +87,3 @@ uv sync --no-cache --extra desktop --extra inference-cloud --extra inference-goo
 ### The model is slow
 
 Start with 2B. If you have headroom, compare with [Qwen 3.5 4B](https://ollama.com/library/qwen3.5:4b) using the same prompt in a fresh chat. While the model is loaded, `ollama ps` shows CPU/GPU use in **PROCESSOR**. Check [Ollama GPU compatibility](https://docs.ollama.com/gpu) rather than assuming acceleration.
-
-**Verified in the captured log:** the installer started and the Rust extension built. The log does not verify completion of `uv sync` or a working OpenJarvis local chat.
