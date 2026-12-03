@@ -103,5 +103,3 @@ O [modo `--no-cache` do uv](https://docs.astral.sh/uv/concepts/cache/) usa um ca
 ### O modelo responde devagar
 
 Comece pelo **2B**. Se houver margem de desempenho, compare com o [Qwen 3.5 4B](https://ollama.com/library/qwen3.5:4b), usando a mesma pergunta em conversas novas. Para verificar se o Ollama está usando CPU, GPU ou as duas, rode `ollama ps` em outro PowerShell enquanto o modelo estiver carregado e veja a coluna **PROCESSOR**. Consulte a [compatibilidade de GPU do Ollama](https://docs.ollama.com/gpu) antes de contar com aceleração.
-
-**Estado do teste:** o instalador foi aberto e o log registrou a compilação da extensão Rust. A conclusão do `uv sync` e o chat local no OpenJarvis ainda não foram confirmados.
