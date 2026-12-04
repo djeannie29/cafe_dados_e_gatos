@@ -1,5 +1,9 @@
 # GiraVitrine | TV de Ofertas
 
+![Capa do vídeo do GiraVitrine com uma TV Box e anúncios de pão, café e imóvel](capa-video.png)
+
+*Capa do vídeo de demonstração. Na TV, o GiraVitrine exibe um anúncio por vez.*
+
 [Português](#português) · [Español](#español) · [English](#english)
 
 ## Português
