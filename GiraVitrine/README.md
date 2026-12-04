@@ -1,5 +1,7 @@
 # GiraVitrine | TV de Ofertas
 
+Português · [Español](README.es.md) · [English](README.en.md)
+
 **GiraVitrine** é um app gratuito do canal **Café com Dados e Gatos**. Uma TV Box com Android 9 ou superior exibe ofertas e anúncios de comércios, imobiliárias e prestadores de serviço. Você muda o painel pelo navegador do celular ou computador e a TV mostra a mudança assim que você salva. O download e o uso são gratuitos, sem conta ou mensalidade. O painel funciona localmente no Android da caixa.
 
 Versão **0.5.1**. [Baixar APK para a TV Box](https://github.com/djeannie29/cafe_dados_e_gatos/releases/download/giravitrine-v0.5.1/GiraVitrine.apk). Veja [Como usar o GiraVitrine](MARCA_PROPRIA.md) para montar um painel com a sua marca. Os resultados da versão estão em [Testes](TESTES.md).
