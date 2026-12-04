@@ -1,0 +1,71 @@
+:root {
+  color-scheme: dark;
+  --bg: #181613;
+  --panel: #262019;
+  --line: #5a4432;
+  --fg: #fff0d5;
+  --muted: #dbc2a4;
+  --accent: #ffc274;
+  font-family: system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+.top { border-bottom: 1px solid var(--line); }
+.top div { display: flex; align-items: center; gap: .75rem; max-width: 680px; margin: auto; padding: .95rem 1.15rem; font-weight: 750; }
+.top small { display: block; color: var(--muted); font-size: .75rem; font-weight: 500; }
+.brand-mark { width: 1.35rem; height: .95rem; border: 2px solid var(--accent); border-radius: .23rem; position: relative; }
+.brand-mark::after { content: ""; position: absolute; bottom: -.28rem; left: 24%; width: 52%; border-bottom: 2px solid var(--accent); }
+main { width: 100%; max-width: 680px; margin: 0 auto; padding: 1.4rem 1rem; }
+.editor-open { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+.editor-open main { flex: 1; min-height: 0; padding: 0; }
+#board { height: 100%; display: flex; flex-direction: column; }
+.board-content { flex: 1; overflow-y: auto; padding: 1.4rem 1rem; }
+h1 { font-size: clamp(1.8rem, 7vw, 2.65rem); letter-spacing: -.045em; line-height: 1.03; margin: 0 0 .8rem; }
+p { line-height: 1.46; color: var(--muted); margin: .55rem 0 1.1rem; }
+.panel, article { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 1.05rem; }
+.pair { max-width: 425px; margin: .8rem auto 0; }
+form, #list { display: grid; gap: .85rem; }
+input:not([type=checkbox]), select, button { font: inherit; min-height: 44px; }
+label { font-size: .91rem; font-weight: 650; }
+input:not([type=checkbox]), select { display: block; width: 100%; min-width: 0; margin-top: .32rem; background: var(--bg); padding: .62rem .65rem; border-radius: 8px; border: 1px solid var(--line); color: var(--fg); }
+input[type=checkbox] { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+button { color: var(--fg); background: #3a2e22; padding: .6rem .85rem; border: 1px solid var(--line); border-radius: 9px; cursor: pointer; font-weight: 700; }
+button.primary { background: var(--accent); color: #261b11; border-color: var(--accent); }
+button.secondary { background: transparent; border-color: var(--accent); color: var(--accent); }
+button:disabled { opacity: .48; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#code { font-size: 1.45rem; letter-spacing: .23em; }
+.help { font-size: .86rem; margin: .85rem 0 0; }
+fieldset { padding: 0; margin: 1rem 0 0; min-width: 0; border: 0; }
+legend { font-weight: 700; margin-bottom: .6rem; }
+#add { margin-top: .8rem; width: 100%; }
+article { display: grid; gap: .75rem; }
+.offer-head, .offer-actions, .inline { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
+.offer-head { justify-content: space-between; color: var(--muted); }
+.offer-actions button { padding-inline: .65rem; }
+.fields { display: grid; gap: .75rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.fields > label:nth-child(-n+2) { grid-column: 1 / -1; }
+.photo { display: grid; gap: .55rem; }
+.photo img { width: 100%; max-height: 175px; object-fit: cover; border-radius: 8px; }
+.photo input { font-size: .85rem; }
+.savebar { padding: .7rem 1rem max(.7rem, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
+.savebar button { width: 100%; }
+.status { border: 1px solid var(--line); background: var(--panel); border-radius: 10px; padding: .75rem; }
+.savebar .status { margin: 0 0 .5rem; }
+.status.error { border-color: #ffa794; color: #ffd2c9; }
+@media (max-width: 360px) { .fields { grid-template-columns: 1fr; } }
+
+.identity-panel { display: grid; gap: .45rem; }
+.identity-panel #shop-logo-preview { max-width: 100%; width: 160px; height: 75px; object-fit: contain; object-position: left; }
+.identity-panel #remove-logo { justify-self: start; }
+.template-field { display: block; }
+
+.photo small { color: var(--muted); line-height: 1.4; }
+.photo .artwork-preview { max-height: none; aspect-ratio: 16 / 9; object-fit: contain; }
+
+.accent-field { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
+.accent-field input[type=color] { width: 3.6rem; padding: .2rem; margin: 0; cursor: pointer; }
+.accent-field output { min-width: 4.5rem; font-variant-numeric: tabular-nums; }
+
+.identity-panel small { color: var(--muted); line-height: 1.4; }

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="br.com.cafecomdadosegatos.tvprobe">
+  <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28"/>
+  <application android:label="TV test probe"/>
+  <instrumentation android:name=".Probe" android:targetPackage="br.com.cafecomdadosegatos.tvprobe"/>
+</manifest>

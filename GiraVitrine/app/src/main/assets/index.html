@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#181613">
+  <title>@@APP_NAME@@ · @@APP_DESCRIPTION@@</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script defer src="/editor.js"></script>
+</head>
+<body>
+  <header class="top"><div><span class="brand-mark" aria-hidden="true"></span><span><span id="app-name">@@APP_NAME@@</span><small>@@APP_DESCRIPTION@@</small></span></div></header>
+  <main>
+    <section id="pair" class="pair panel">
+      <h1>Conectar à TV</h1>
+      <p>Digite o código de seis números que aparece na tela da TV.</p>
+      <form id="pair-form">
+        <label for="code">Código da TV</label>
+        <input id="code" name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="off" required>
+        <button id="pair-button" class="primary" type="submit">Conectar</button>
+      </form>
+      <p class="help">Use somente a rede privada do comércio. A conexão local é em HTTP.</p>
+      <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <section id="board" hidden>
+      <div class="board-content">
+        <h1>Ofertas na TV</h1>
+        <p>Faça suas alterações e toque em <strong>Salvar na TV</strong>.</p>
+        <fieldset id="identity">
+          <legend>Identidade visual</legend>
+          <div class="panel identity-panel">
+            <label for="shop-name">Nome na TV (opcional)</label>
+            <input id="shop-name" maxlength="60" placeholder="Ex. Padaria da Praça">
+            <label for="shop-signature">Assinatura do painel (opcional)</label>
+            <input id="shop-signature" maxlength="60" placeholder="Ex. Minha empresa">
+            <label for="shop-logo">Logomarca (opcional, JPEG ou PNG)</label>
+            <input id="shop-logo" type="file" accept="image/jpeg,image/png">
+            <img id="shop-logo-preview" alt="Prévia da logomarca" hidden>
+            <button id="remove-logo" type="button" hidden>Remover logomarca</button>
+            <label for="shop-accent">Cor de destaque</label>
+            <div class="accent-field">
+              <input id="shop-accent" type="color" value="#ffc274">
+              <output id="accent-value" for="shop-accent">#FFC274</output>
+              <button id="reset-accent" type="button">Restaurar destaque</button>
+            </div>
+            <label for="shop-background">Cor de fundo</label>
+            <div class="accent-field">
+              <input id="shop-background" type="color" value="#181613">
+              <output id="background-value" for="shop-background">Do modelo</output>
+              <button id="reset-background" type="button">Usar fundo do modelo</button>
+            </div>
+            <small>Em Meu modelo, a arte enviada ocupa o fundo.</small>
+          </div>
+        </fieldset>
+        <fieldset id="display-settings">
+          <legend>Exibição na TV</legend>
+          <div class="panel identity-panel">
+            <label for="rotation-seconds">Tempo por oferta (segundos)</label>
+            <input id="rotation-seconds" type="number" inputmode="numeric" min="3" max="60" step="1" value="8" required>
+            <small>De 3 a 60 segundos. O mesmo tempo vale para todas as ofertas.</small>
+          </div>
+        </fieldset>
+        <fieldset id="editable">
+          <legend>Lista de ofertas</legend>
+          <div id="list"></div>
+          <button id="add" type="button" class="secondary">Adicionar oferta</button>
+        </fieldset>
+      </div>
+      <div class="savebar">
+        <p id="session-status" class="status error" role="status" hidden></p>
+        <button id="save" class="primary" type="button">Salvar na TV</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

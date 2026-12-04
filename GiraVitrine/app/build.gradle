@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+}
+
+android {
+    namespace 'br.com.cafecomdadosegatos.tvdeofertas'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.cafecomdadosegatos.tvdeofertas'
+        minSdk 28
+        targetSdk 35
+        versionCode 11
+        versionName '0.5.1'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

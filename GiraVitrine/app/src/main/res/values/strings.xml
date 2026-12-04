@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GiraVitrine</string>
+    <string name="app_description">TV de Ofertas</string>
+    <style name="TvTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#141414</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#FFC576</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
